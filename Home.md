@@ -1,1 +1,1 @@
-# Semifinals Docs
+Welcome to the Semifinals documentation. Our documentation is planned to be transferred to a dedicated website, but until then lives here. For the API reference and tutorials for working with the Semifinals API, check the side bar.
