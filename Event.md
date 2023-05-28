@@ -1,5 +1,7 @@
 # Events Reference
 
+Events are the way Semifinals represents a logical set of matches. They can take many forms, such as tournament brackets, individual sets, and others.
+
 ## Types
 
 ### Event Object
@@ -30,7 +32,7 @@ POST /events
 
 Create a new event. Returns an [event object](#event-object) on success.
 
-#### JSON Body Params
+**JSON Body Params**
 
 | FIELD | TYPE | DESCRIPTION |
 | --- | --- | --- |
@@ -53,7 +55,7 @@ PATCH /events/{event.id}
 
 Modifies the given event. Returns the new [event object](#event-object) on success.
 
-#### JSON Body Params
+**JSON Body Params**
 
 | FIELD | TYPE | DESCRIPTION |
 | --- | --- | --- |
