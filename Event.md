@@ -1,5 +1,3 @@
-# Events Reference
-
 Events are the way Semifinals represents a logical set of matches. They can take many forms, such as tournament brackets, individual sets, and others.
 
 ## Types
